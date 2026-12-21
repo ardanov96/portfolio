@@ -6,48 +6,48 @@ import SplitText from './SplitText';
 
 const jobs = [
   {
-    period: '2026',
-    role: 'Full Stack Developer',
-    company: 'Trivgoo',
-    desc: 'Engineered a next-generation Online Travel Agency platform featuring an AI-driven itinerary planner. Built real-time booking, campaign management, flash sales, and multi-role agent system from the ground up using React, Node.js, and MySQL.',
-    tags: ['React', 'Node.js', 'MySQL', 'AI', 'Express.js'],
+    period: 'Jul 2025 – Present',
+    role: 'Web Developer',
+    company: 'Freelance',
+    desc: 'Developed and maintained client websites, covering backend, database, frontend, and deployment. Projects include tikajaya.com and studio3bali.com, as well as other freelance web applications.',
+    tags: ['Laravel', 'Node.js', 'Next.js', 'Astro', 'MySQL', 'PostgreSQL'],
   },
   {
-    period: '2024 – 2025',
-    role: 'Freelance Full Stack Developer',
-    company: 'Portalog',
-    desc: 'Designed and developed a comprehensive web-based management system for small-to-medium freight forwarding companies — automating manual workflows, improving data accuracy, and providing real-time visibility into the shipping lifecycle.',
-    tags: ['Next.js', 'Node.js', 'PostgreSQL'],
+    period: 'Feb 2024 – Jul 2025',
+    role: 'Content Moderator',
+    company: 'Gear Inc',
+    desc: 'Moderated content in the Back Office department at Gear Inc. Indonesia (Denpasar, Bali), applying platform policies and quality standards.',
+    tags: ['Back Office', 'Content Moderation', 'Policy Compliance', 'Quality Standards'],
   },
   {
-    period: '2023 – 2024',
-    role: 'Freelance Frontend Developer',
-    company: 'Self Employed',
-    desc: 'Delivered scalable front-end architectures for FinTech (Forex), Car Rental, Hospitality, and Tourism clients. Built 7+ production-grade web applications independently using Next.js and React.',
-    tags: ['Next.js', 'React', 'Tailwind', 'Vercel'],
+    period: 'Sep 2022 – Jan 2024',
+    role: 'Web Developer',
+    company: 'Freelance',
+    desc: 'Built and maintained websites and web applications for clients, covering frontend, backend, database, and deployment.',
+    tags: ['Next.js', 'React', 'Node.js', 'Tailwind CSS', 'PostgreSQL', 'Vercel'],
   },
   {
-    period: '2020 – 2022',
-    role: 'Full Stack Developer',
+    period: 'Aug 2020 – Aug 2022',
+    role: 'Full-Stack Developer',
     company: 'PT. Appkey',
-    desc: 'Developed and maintained web applications including Toyota Smile, a workforce outsourcing platform operating in Japan. Responsible for both frontend and backend development.',
-    tags: ['PHP', 'Laravel', 'MySQL', 'JavaScript'],
+    desc: 'Developed and maintained web-based applications. Contributed to company profile projects such as Toyota Smile Life, a Toyota Group company in Japan offering senior living, staffing, and life services.',
+    tags: ['PHP', 'Laravel', 'MySQL', 'JavaScript', 'Material CSS'],
   },
   {
     period: '2019 – 2020',
-    role: 'Backend Developer',
-    company: 'Mindimedia',
-    desc: 'Maintained and enhanced an internal Property Management System (PMS) called Guirez for managing hotels, villas, and accommodation properties owned by Mindimedia\'s clients.',
-    tags: ['PHP', 'Laravel', 'MySQL'],
-  },
-  {
-    period: '2018 – 2019',
-    role: 'Backend Developer',
-    company: 'CV. Harmoni Permata',
-    desc: 'Developed RESTful APIs using Slim Framework for lightweight microservices and Laravel for complex full-stack systems. Designed and optimized relational MySQL databases.',
-    tags: ['PHP', 'Slim Framework', 'Laravel', 'MySQL'],
+    role: 'Web Developer',
+    company: 'Freelance',
+    desc: 'Delivered custom websites and web applications for small business clients, covering requirements, UI implementation, backend, database design, and deployment. Handled client communication and ongoing maintenance.',
+    tags: ['PHP', 'Laravel', 'MySQL', 'JavaScript'],
   },
 ];
+
+const education = {
+  year: '2018',
+  school: 'STMIK Stikom Bali',
+  major: 'Information System',
+  gpa: 'GPA 3.31',
+};
 
 export default function Experience() {
   const ref    = useRef(null);
@@ -78,7 +78,7 @@ export default function Experience() {
 
         <div className="space-y-0">
           {jobs.map((job, i) => (
-            <motion.div key={job.company}
+            <motion.div key={`${job.period}-${job.company}`}
               initial={{ opacity: 0, x: -20 }} animate={inView ? { opacity: 1, x: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.1 + i * 0.1 }}
               className="relative pl-10 md:pl-16 py-10 border-b border-[#1e1e1e] last:border-b-0 group"
@@ -115,6 +115,25 @@ export default function Experience() {
           ))}
         </div>
       </div>
+
+      {/* Education */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={inView ? { opacity: 1, y: 0 } : {}}
+        transition={{ duration: 0.6, delay: 0.5 }}
+        className="mt-20 pt-10 border-t border-[#1e1e1e] grid md:grid-cols-[180px_1fr] gap-6 md:gap-10 pl-10 md:pl-16"
+      >
+        <div>
+          <div className="font-mono text-[0.62rem] tracking-[0.2em] uppercase text-gold mb-1">Education</div>
+          <div className="font-mono text-[0.65rem] tracking-[0.12em] text-soft">{education.year}</div>
+        </div>
+        <div>
+          <div className="font-display text-2xl font-light text-white mb-1">{education.school}</div>
+          <div className="font-mono text-[0.65rem] tracking-[0.1em] text-soft uppercase">
+            {education.major} · {education.gpa}
+          </div>
+        </div>
+      </motion.div>
     </section>
   );
 }

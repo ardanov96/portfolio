@@ -4,10 +4,10 @@ import { useRef } from 'react';
 import SplitText from './SplitText';
 
 const categories = [
-  { label: 'Frontend',       tags: ['HTML5', 'CSS3', 'JavaScript', 'React', 'Next.js', 'Tailwind CSS', 'Framer Motion'] },
-  { label: 'Backend',        tags: ['Node.js', 'Express.js', 'PHP', 'Laravel', 'Slim Framework', 'REST APIs'] },
-  { label: 'Database',       tags: ['MySQL', 'PostgreSQL', 'Query Optimization', 'Schema Design'] },
-  { label: 'DevOps & Tools', tags: ['Git', 'Bash', 'Linux CLI', 'Vercel', 'GitHub'] },
+  { label: 'Frontend',       tags: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Astro', 'Tailwind CSS', 'Framer Motion'] },
+  { label: 'Backend',        tags: ['Node.js', 'Express.js', 'PHP', 'Laravel', 'REST APIs'] },
+  { label: 'Database',       tags: ['MySQL', 'PostgreSQL', 'Redis', 'Query Optimization', 'Schema Design'] },
+  { label: 'DevOps & Tools', tags: ['Git', 'GitHub', 'GitHub Actions', 'Bash', 'Linux VPS', 'Vercel'] },
 ];
 
 export default function Skills() {

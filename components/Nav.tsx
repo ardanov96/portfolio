@@ -81,7 +81,7 @@ export default function Nav() {
 
       {/* CTA */}
       <a
-        href="mailto:ardanov96@gmail.com"
+        href="mailto:ardhakrs@gmail.com"
         className="hidden md:inline-flex items-center gap-2 font-mono text-[0.65rem] tracking-[0.15em] uppercase
           px-5 py-2.5 border border-[#333] text-soft hover:border-gold hover:text-gold transition-all duration-300"
       >

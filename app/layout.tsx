@@ -33,12 +33,12 @@ const exo2 = Exo_2({
 });
 
 export const metadata: Metadata = {
-  title: 'Ardha Putra — Senior Full Stack Developer',
-  description: 'Senior Full Stack Developer based in Bali, Indonesia. 8+ years building scalable digital products across FinTech, Travel, Hospitality, and Logistics.',
-  keywords: ['Full Stack Developer', 'Next.js', 'React', 'Node.js', 'Bali', 'Indonesia'],
+  title: 'Ardha Putra — Full Stack Developer',
+  description: 'Full Stack Developer based in Bali, Indonesia. 7+ years building scalable digital products across FinTech, Travel, Hospitality, Architecture, and Logistics.',
+  keywords: ['Full Stack Developer', 'Laravel', 'Next.js', 'React', 'Node.js', 'Bali', 'Indonesia'],
   openGraph: {
-    title: 'Ardha Putra — Senior Full Stack Developer',
-    description: '8+ years engineering scalable digital products across multiple industries.',
+    title: 'Ardha Putra — Full Stack Developer',
+    description: '7+ years engineering scalable digital products across multiple industries.',
     type: 'website',
   },
   icons: {

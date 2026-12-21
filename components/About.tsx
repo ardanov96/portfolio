@@ -20,10 +20,10 @@ function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 }
 
 const stats = [
-  { num: 8,  suffix: '+', label: 'Years Experience' },
-  { num: 9,  suffix: '+', label: 'Live Projects'    },
-  { num: 6,  suffix: '',  label: 'Companies'         },
-  { num: 5,  suffix: '',  label: 'Industries'        },
+  { num: 7,  suffix: '+', label: 'Years Experience' },
+  { num: 12, suffix: '',  label: 'Web Projects'     },
+  { num: 2,  suffix: '',  label: 'Companies'        },
+  { num: 6,  suffix: '+', label: 'Industries'       },
 ];
 
 const container = {
@@ -79,9 +79,9 @@ export default function About() {
             className="space-y-5 text-soft leading-[1.9]"
           >
             {[
-              <>I'm <span className="text-light font-medium">Bagus Putu Ardha Krishna Putra</span>, a self-driven Full Stack Developer based in Denpasar, Bali. I started my journey in 2018 as a backend developer and have since evolved into a versatile engineer capable of owning entire product lifecycles — from database architecture to polished frontend experiences.</>,
-              <>Over 8 years, I've delivered solutions across <span className="text-light">FinTech</span>, <span className="text-light">automotive</span>, <span className="text-light">hospitality</span>, <span className="text-light">logistics</span>, and <span className="text-light">travel tech</span> — working solo or leading small teams, always as the person who gets things shipped.</>,
-              <>Currently available for <span className="text-gold">freelance projects</span> and <span className="text-gold">senior engineering roles</span> that value craftsmanship and product thinking.</>,
+              <>I'm <span className="text-light font-medium">Bagus Putu Ardha Krishna Putra</span>, a self-driven Full Stack Developer based in Denpasar, Bali. After graduating in Information System from <span className="text-light">STMIK Stikom Bali</span> in 2018, I began delivering freelance web solutions in 2019 — growing into a versatile engineer capable of owning entire product lifecycles, from database architecture to deployment.</>,
+              <>Over 7+ years, I've built freelance web applications across <span className="text-light">FinTech</span>, <span className="text-light">automotive</span>, <span className="text-light">hospitality</span>, <span className="text-light">logistics</span>, <span className="text-light">architecture</span>, and <span className="text-light">travel tech</span>, alongside professional experience at <span className="text-light">PT. Appkey</span> and <span className="text-light">Gear Inc</span>.</>,
+              <>Currently available for <span className="text-gold">freelance projects</span> and <span className="text-gold">full-stack engineering roles</span> that value craftsmanship and product thinking.</>,
             ].map((text, i) => (
               <motion.p key={i} variants={item}>{text}</motion.p>
             ))}
@@ -177,7 +177,7 @@ export default function About() {
                   Bagus Ardha Putra
                 </p>
                 <p className="font-mono text-[0.55rem] tracking-[0.15em] uppercase text-[#555] mt-0.5">
-                  Senior Full Stack Developer · Bali
+                  Full Stack Developer · Bali
                 </p>
               </motion.div>
             </div>

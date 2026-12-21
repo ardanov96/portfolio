@@ -151,17 +151,17 @@ export default function Contact() {
 
         <motion.p variants={item}
           className="text-soft leading-[1.85] mb-12 max-w-md mx-auto">
-          Open to senior engineering roles, ambitious freelance projects, and long-term
+          Open to full-stack engineering roles, ambitious freelance projects, and long-term
           collaborations. Based in Bali — available globally.
         </motion.p>
 
         {/* Email with underline animation */}
         <motion.div variants={item} className="inline-block relative group">
-          <a href="mailto:ardanov96@gmail.com"
+          <a href="mailto:ardhakrs@gmail.com"
             className="font-cormorant font-light italic text-white hover:text-gold transition-colors duration-300 pb-1 relative"
             style={{ fontSize: 'clamp(1.6rem, 3.5vw, 3rem)' }}
           >
-            ardanov96@gmail.com
+            ardhakrs@gmail.com
             <motion.span
               className="absolute bottom-0 left-0 h-px bg-gold"
               initial={{ width: '40%' }}
@@ -186,7 +186,7 @@ export default function Contact() {
           className="flex justify-center flex-wrap gap-10"
         >
           <MagneticLink href="https://github.com/ardanov96" icon="⌥" label="GitHub" external />
-          <MagneticLink href="tel:+6289563464759" icon="✆" label="+62 895 6346 47599" />
+          <MagneticLink href="tel:+62895634647599" icon="✆" label="+62 895 6346 47599" />
           <MagneticLink href="#" icon="◎" label="Bali, Indonesia" />
         </motion.div>
       </motion.div>

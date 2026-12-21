@@ -46,7 +46,7 @@ export default function Hero() {
         <motion.div {...fadeUp(0.3)} className="flex items-center gap-3 md:gap-4 mb-6 md:mb-8">
           <span className="w-6 md:w-10 h-px bg-gold shrink-0" />
           <span className="font-mono text-[0.55rem] md:text-[0.65rem] tracking-[0.18em] md:tracking-[0.25em] uppercase text-gold leading-relaxed">
-            Senior Full Stack Developer · Bali, Indonesia
+            Full Stack Developer · Bali, Indonesia
           </span>
         </motion.div>
 
@@ -75,7 +75,7 @@ export default function Hero() {
           className="text-soft text-base md:text-lg max-w-xl leading-relaxed mb-8 md:mb-10"
         >
           Engineering scalable digital products — from RESTful APIs to immersive frontends.{' '}
-          <span className="text-light">8+ years</span> across FinTech, Hospitality, Logistics & Travel.
+          <span className="text-light">7+ years</span> across FinTech, Hospitality, Logistics, Architecture & Travel.
         </motion.p>
 
         {/* CTAs */}

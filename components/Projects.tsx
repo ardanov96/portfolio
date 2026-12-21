@@ -4,16 +4,18 @@ import { useRef } from 'react';
 import SplitText from './SplitText';
 
 const projects = [
-  { name: 'Trivgoo',      thumb: '/trivgoo.png',     domain: 'Travel Tech · OTA Platform',       desc: 'Next-gen Online Travel Agency with AI-driven itinerary planner, real-time booking, flash sales, and multi-agent management.', url: 'https://trivgoo.com/id',             stack: ['React','Node.js','MySQL','AI'], featured: true },
-  { name: 'Portalog',     thumb: '/portalog.png',    domain: 'SaaS · Freight & Logistics',       desc: 'End-to-end logistics management platform for freight forwarder and PPJK companies in Indonesia — shipment tracking, document management, and customs clearance workflow.', url: 'https://portalog.vercel.app/',       stack: ['Next.js','React','Tailwind']},
-  { name: 'Nusantacar',   thumb: '/nusantacar.png',  domain: 'Automotive · Car Rental',          desc: 'Full-featured car rental platform with booking management, fleet showcase, and real-time availability for Indonesian market.', url: 'https://nusantacar.vercel.app/',     stack: ['Next.js','React','Tailwind']},
-  { name: 'Kelana Trip',  thumb: '/kelanatrip.png',  domain: 'Tourism · Travel Agency',          desc: 'Tourism and travel booking platform featuring curated destinations, tour packages, and seamless reservation flow.',            url: 'https://kelanatrip.vercel.app/',     stack: ['Next.js','React','Tailwind']},
-  { name: 'Leanbrew',     thumb: '/leanbrew.png',    domain: 'Hospitality · Coffee & Lifestyle', desc: 'Lifestyle brand web presence for a modern coffee shop — menu showcase, brand storytelling, and membership.',                 url: 'https://leanbrew.vercel.app/',       stack: ['Next.js','React','Tailwind']},
-  { name: 'Nextfit',      thumb: '/nextfit.png',     domain: 'Hospitality · Fitness',            desc: 'Premium gym and fitness studio platform with class scheduling, membership tiers, and trainer profiles.',                      url: 'https://nextfit-chi.vercel.app/',    stack: ['Next.js','React','Tailwind']},
-  { name: 'Jinah Trade',  thumb: '/jinahtrade.png',  domain: 'FinTech · Forex Trading',          desc: 'High-performance Forex trading frontend with real-time data visualization and trading interface for financial markets.',      url: 'https://jinah-trade.vercel.app/',    stack: ['Next.js','React','Chart.js']},
-  { name: 'Fufawork',     thumb: '/fufawork.png',    domain: 'SaaS · Workforce Management',      desc: 'Workforce management platform for HR operations, employee scheduling, and company productivity tools.',                       url: 'https://fufawork.vercel.app/',       stack: ['Next.js','React','Tailwind']},
-  { name: 'Nornickel ID', thumb: '/nornickel.png',   domain: 'Corporate · Mining & Resources',   desc: 'Corporate website for mining and natural resources company — company profile, operations, and investor relations.',           url: 'https://nornickel-id.vercel.app/',   stack: ['Next.js','React','Tailwind']},
-  { name: 'Toyota Smile', thumb: '/toyotasmile.png', domain: 'Automotive · Workforce · Japan',   desc: 'Official platform for Toyota Smile, a workforce outsourcing company in Japan. Built during tenure at PT. Appkey.',           url: 'https://www.toyotasmile.co.jp/',     stack: ['PHP','Laravel','MySQL']},
+  { name: 'Trivgoo',           thumb: '/trivgoo.png',     domain: 'Travel Tech · OTA Platform',          engagement: 'Freelance',  desc: 'AI-driven Online Travel Agency platform with itinerary planner, real-time booking, flash sales, PDF/QR receipts, and multi-language support.', url: 'https://trivgoo-frontend.vercel.app/', stack: ['React','TypeScript','Node.js','MySQL','Redis'], featured: true },
+  { name: 'Tika Jaya',         thumb: '/tikajaya.png',    domain: 'Enterprise · Performance & Bonus',    engagement: 'Freelance',  desc: 'Single-tenant Laravel enterprise system for employee KPI appraisal, project bonus pool allocation, and RAB cost & schedule control.', url: 'https://tikajaya.com/',                  stack: ['PHP','Laravel','MySQL'] },
+  { name: 'Studio 3 Bali',     thumb: '/studio3bali.png', domain: 'Architecture · Lead Generation',      engagement: 'Freelance',  desc: 'Bilingual Astro SSG platform for a Bali architecture & design-build studio with interactive cost estimator and signed webhook pipeline to Laravel.', url: 'https://studio3bali.com/',               stack: ['Astro','TypeScript','Tailwind','Laravel'] },
+  { name: 'Portalog',          thumb: '/portalog.png',    domain: 'SaaS · Freight & Logistics',          engagement: 'Freelance',  desc: 'End-to-end logistics management platform for freight forwarder and PPJK companies in Indonesia — shipment tracking, document management, and customs clearance workflow.', url: 'https://portalog.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
+  { name: 'Nusantacar',        thumb: '/nusantacar.png',  domain: 'Automotive · Car Rental',             engagement: 'Freelance',  desc: 'Niche luxury Lexus rental application in Jakarta featuring dynamic fleet catalog, multi-step booking flow, and Next.js SSR.', url: 'https://nusantacar.vercel.app/',         stack: ['Next.js','Tailwind','Framer Motion'] },
+  { name: 'Kelana Trip',       thumb: '/kelanatrip.png',  domain: 'Tourism · Travel Agency',             engagement: 'Freelance',  desc: 'Tourism and travel booking platform featuring curated destinations, tour packages, and seamless reservation flow.', url: 'https://kelanatrip.vercel.app/',         stack: ['Next.js','React','Tailwind'] },
+  { name: 'Leanbrew',          thumb: '/leanbrew.png',    domain: 'Hospitality · Coffee & Lifestyle',    engagement: 'Freelance',  desc: 'Lifestyle brand web presence for a modern coffee shop — menu showcase, brand storytelling, and membership.', url: 'https://leanbrew.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
+  { name: 'Nextfit',           thumb: '/nextfit.png',     domain: 'Hospitality · Fitness',               engagement: 'Freelance',  desc: 'Premium gym and fitness studio platform with class scheduling, membership tiers, and trainer profiles.', url: 'https://nextfit-chi.vercel.app/',        stack: ['Next.js','React','Tailwind'] },
+  { name: 'Jinah Trade',       thumb: '/jinahtrade.png',  domain: 'FinTech · Forex Trading',             engagement: 'Freelance',  desc: 'High-performance Forex trading frontend with real-time data visualization and trading interface for financial markets.', url: 'https://jinah-trade.vercel.app/',        stack: ['Next.js','React','Chart.js'] },
+  { name: 'Fufawork',          thumb: '/fufawork.png',    domain: 'SaaS · Workforce Management',         engagement: 'Freelance',  desc: 'Workforce management platform for HR operations, employee scheduling, and company productivity tools.', url: 'https://fufawork.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
+  { name: 'Nornickel ID',      thumb: '/nornickel.png',   domain: 'Corporate · Mining & Resources',      engagement: 'Freelance',  desc: 'Corporate website for mining and natural resources company — company profile, operations, and investor relations.', url: 'https://nornickel-id.vercel.app/',       stack: ['Next.js','React','Tailwind'] },
+  { name: 'Toyota Smile Life', thumb: '/toyotasmile.png', domain: 'Automotive · Workforce · Japan',      engagement: 'PT. Appkey', desc: 'Company profile website for Toyota Smile Life, a Toyota Group company in Japan offering senior living, staffing, and life services. Built during tenure at PT. Appkey.', url: 'https://www.toyotasmile-h.jp/',          stack: ['PHP','Laravel','MySQL','Material CSS'] },
 ];
 
 // ── 3D tilt card ──
@@ -80,7 +82,7 @@ export default function Projects() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
       >
         <div className="section-tag">04 — Projects</div>
-        <div className="font-display font-light mb-16"
+        <div className="font-display font-light mb-6"
           style={{ fontSize: 'clamp(2.8rem, 5vw, 5rem)', lineHeight: 1.15 }}>
           <div className="flex flex-wrap items-baseline gap-x-[0.25em]">
             <SplitText text="Selected"
@@ -93,6 +95,9 @@ export default function Projects() {
               delay={0.24} stagger={0.07} />
           </div>
         </div>
+        <p className="text-soft text-sm mb-14 max-w-2xl leading-relaxed">
+          All web projects below were delivered as <span className="text-light">Freelance</span> engagements, except <span className="text-light">Toyota Smile Life</span> which was built during tenure at <span className="text-gold">PT. Appkey</span>.
+        </p>
       </motion.div>
 
       <motion.div
@@ -150,8 +155,19 @@ export default function Projects() {
 
               {/* ── Body ── */}
               <div className="p-6">
-                <div className="font-mono text-[0.58rem] tracking-[0.18em] uppercase text-gold mb-2">
-                  {p.domain}
+                <div className="flex items-start justify-between gap-3 mb-2">
+                  <div className="font-mono text-[0.58rem] tracking-[0.18em] uppercase text-gold">
+                    {p.domain}
+                  </div>
+                  <span
+                    className={`shrink-0 font-mono text-[0.5rem] tracking-[0.12em] uppercase px-2 py-0.5 border ${
+                      p.engagement === 'PT. Appkey'
+                        ? 'border-gold/50 text-gold bg-gold/5'
+                        : 'border-[#262626] text-soft'
+                    }`}
+                  >
+                    {p.engagement}
+                  </span>
                 </div>
 
                 <div className="overflow-hidden mb-2">
