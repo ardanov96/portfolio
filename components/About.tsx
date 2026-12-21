@@ -21,7 +21,7 @@ function Counter({ to, suffix = '' }: { to: number; suffix?: string }) {
 
 const stats = [
   { num: 7,  suffix: '+', label: 'Years Experience' },
-  { num: 12, suffix: '',  label: 'Web Projects'     },
+  { num: 13, suffix: '',  label: 'Web Projects'     },
   { num: 2,  suffix: '',  label: 'Companies'        },
   { num: 6,  suffix: '+', label: 'Industries'       },
 ];

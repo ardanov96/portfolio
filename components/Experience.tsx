@@ -9,8 +9,8 @@ const jobs = [
     period: 'Jul 2025 – Present',
     role: 'Web Developer',
     company: 'Freelance',
-    desc: 'Developed and maintained client websites, covering backend, database, frontend, and deployment. Projects include tikajaya.com and studio3bali.com, as well as other freelance web applications.',
-    tags: ['Laravel', 'Node.js', 'Next.js', 'Astro', 'MySQL', 'PostgreSQL'],
+    desc: 'Developed and maintained client websites and web systems end-to-end — covering backend, database, frontend, and deployment. Built Hillside Eden Ubud (hillsideedenubud.com) alongside Studio 3 Bali (studio3bali.com), as well as Tika Jaya (tikajaya.com) and other freelance web applications.',
+    tags: ['Next.js', 'Laravel', 'Node.js', 'Prisma', 'PostgreSQL', 'MySQL'],
   },
   {
     period: 'Feb 2024 – Jul 2025',

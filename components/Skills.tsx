@@ -6,7 +6,7 @@ import SplitText from './SplitText';
 const categories = [
   { label: 'Frontend',       tags: ['HTML5', 'CSS3', 'JavaScript', 'TypeScript', 'React', 'Next.js', 'Astro', 'Tailwind CSS', 'Framer Motion'] },
   { label: 'Backend',        tags: ['Node.js', 'Express.js', 'PHP', 'Laravel', 'REST APIs'] },
-  { label: 'Database',       tags: ['MySQL', 'PostgreSQL', 'Redis', 'Query Optimization', 'Schema Design'] },
+  { label: 'Database',       tags: ['MySQL', 'PostgreSQL', 'Prisma', 'Redis', 'Query Optimization', 'Schema Design'] },
   { label: 'DevOps & Tools', tags: ['Git', 'GitHub', 'GitHub Actions', 'Bash', 'Linux VPS', 'Vercel'] },
 ];
 
