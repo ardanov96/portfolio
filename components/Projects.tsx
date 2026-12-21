@@ -10,12 +10,12 @@ const projects = [
   { name: 'Studio 3 Bali',     thumb: '/studio3bali.png', domain: 'Architecture · Lead Generation',      engagement: 'Freelance',  desc: 'Bilingual Astro SSG platform for a Bali architecture & design-build studio with interactive cost estimator and signed webhook pipeline to Laravel.', url: 'https://studio3bali.com/',               stack: ['Astro','TypeScript','Tailwind','Laravel'] },
   { name: 'Portalog',          thumb: '/portalog.png',    domain: 'SaaS · Freight & Logistics',          engagement: 'Freelance',  desc: 'End-to-end logistics management platform for freight forwarder and PPJK companies in Indonesia — shipment tracking, document management, and customs clearance workflow.', url: 'https://portalog.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
   { name: 'Nusantacar',        thumb: '/nusantacar.png',  domain: 'Automotive · Car Rental',             engagement: 'Freelance',  desc: 'Niche luxury Lexus rental application in Jakarta featuring dynamic fleet catalog, multi-step booking flow, and Next.js SSR.', url: 'https://nusantacar.vercel.app/',         stack: ['Next.js','Tailwind','Framer Motion'] },
-  { name: 'Kelana Trip',       thumb: '/kelanatrip.png',  domain: 'Tourism · Travel Agency',             engagement: 'Freelance',  desc: 'Tourism and travel booking platform featuring curated destinations, tour packages, and seamless reservation flow.', url: 'https://kelanatrip.vercel.app/',         stack: ['Next.js','React','Tailwind'] },
-  { name: 'Leanbrew',          thumb: '/leanbrew.png',    domain: 'Hospitality · Coffee & Lifestyle',    engagement: 'Freelance',  desc: 'Lifestyle brand web presence for a modern coffee shop — menu showcase, brand storytelling, and membership.', url: 'https://leanbrew.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
+  { name: 'Tircademy',          thumb: '/tircademy.png',          domain: 'Media · News & Education Portal',     engagement: 'Freelance',  desc: 'General news, education, and industry insights portal covering health, construction, architecture, economy, and tourism with search and category navigation.', url: 'https://tircademy.com/',                 stack: ['PHP','Tailwind CSS'] },
+  { name: 'Karya Rahayu',       thumb: '/karyarahayu.png',        domain: 'Retail · Building Materials',         engagement: 'Freelance',  desc: 'Building materials store & supplier website (Tika Jaya Group) for villa, resort, and hotel projects in Bali — natural stone, terrazzo sanitary, waterproofing, and SS316 hardware.', url: 'https://material.tikajaya.com/',         stack: ['Astro 5','Tailwind CSS','TypeScript','Sharp'] },
   { name: 'Nextfit',           thumb: '/nextfit.png',     domain: 'Hospitality · Fitness',               engagement: 'Freelance',  desc: 'Premium gym and fitness studio platform with class scheduling, membership tiers, and trainer profiles.', url: 'https://nextfit-chi.vercel.app/',        stack: ['Next.js','React','Tailwind'] },
   { name: 'Jinah Trade',       thumb: '/jinahtrade.png',  domain: 'FinTech · Forex Trading',             engagement: 'Freelance',  desc: 'High-performance Forex trading frontend with real-time data visualization and trading interface for financial markets.', url: 'https://jinah-trade.vercel.app/',        stack: ['Next.js','React','Chart.js'] },
   { name: 'Fufawork',          thumb: '/fufawork.png',    domain: 'SaaS · Workforce Management',         engagement: 'Freelance',  desc: 'Workforce management platform for HR operations, employee scheduling, and company productivity tools.', url: 'https://fufawork.vercel.app/',           stack: ['Next.js','React','Tailwind'] },
-  { name: 'Nornickel ID',      thumb: '/nornickel.png',   domain: 'Corporate · Mining & Resources',      engagement: 'Freelance',  desc: 'Corporate website for mining and natural resources company — company profile, operations, and investor relations.', url: 'https://nornickel-id.vercel.app/',       stack: ['Next.js','React','Tailwind'] },
+  { name: 'Sewa Excavator Tika Jaya', thumb: '/excavator-tikajaya.png', domain: 'Construction · Heavy Equipment', engagement: 'Freelance',  desc: 'Heavy equipment & excavator rental platform in Bali (3.5T–20T) for villa excavation, cut & fill, and land clearing — featuring unit catalog, pricing estimator, and WhatsApp booking.', url: 'https://excavator.tikajaya.com/',       stack: ['Cost Estimator','WhatsApp CTA','SEO'] },
   { name: 'Toyota Smile Life', thumb: '/toyotasmile.png', domain: 'Automotive · Workforce · Japan',      engagement: 'PT. Appkey', desc: 'Company profile website for Toyota Smile Life, a Toyota Group company in Japan offering senior living, staffing, and life services. Built during tenure at PT. Appkey.', url: 'https://www.toyotasmile-h.jp/',          stack: ['PHP','Laravel','MySQL','Material CSS'] },
 ];
 
@@ -116,6 +116,14 @@ export default function Projects() {
 
               {/* ── Thumbnail ── */}
               <div className="h-44 bg-[#0d0d0d] border-b border-[#1e1e1e] relative overflow-hidden">
+
+                {/* Subtle fallback label when screenshot isn't available yet */}
+                <div className="absolute inset-0 flex flex-col items-center justify-center px-6 text-center pointer-events-none select-none">
+                  <span className="font-display text-2xl font-light text-white/80">{p.name}</span>
+                  <span className="font-mono text-[0.52rem] tracking-[0.16em] uppercase text-gold/70 mt-1">
+                    {p.url.replace(/^https?:\/\//, '').replace(/\/$/, '')}
+                  </span>
+                </div>
 
                 {/* Screenshot */}
                 <img
